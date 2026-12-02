@@ -1,0 +1,24 @@
+{
+  "name": "01-customer-support",
+  "version": "1.0.0",
+  "description": "AI Customer Support Assistant — drafts policy-grounded support replies with the Gemini SDK",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test test/*.test.js",
+    "check:gemini": "node scripts/check-gemini.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@google/genai": "^3.6.1",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
